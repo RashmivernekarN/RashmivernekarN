@@ -27,10 +27,11 @@
 - 👨‍🏫 Teaching Experience: I started my teaching career in 2008 and continue till date.
 
 **Work Experience:**
-*  15 Years Worked as Senior Faculty at Keonics Computer Training Centre, IT Park, Hubli (From 2008 to 2023)
+*   15 Years Worked as Senior Faculty at Keonics Computer Training Centre, IT Park, Hubli (From 2008 to 2023)
 *   4 Months Worked as CAB Faculty at Fatima Degree College, Keshwapur, Hubli in 2014.(Part Time)
+*   6 Months Worked as Data Entry Operator KEONICS IT Park Office, Hubli (From Aug-2023 to Jan-2024)
 *   5 Months Worked as Back Office Executive at Kamal Mehta Group of Companies, Tarihal, Hubli Apr-2025 to Aug-2025
-*   Currently Working as Security Supervisor at Keonics IT Park, Hubli under Libra Detective Security Service (LDSS) From Jan 2024 to till date.
+*   Currently Working as Security Supervisor at Keonics IT Park, Hubli under Libra Detective Security Service (LDSS) From Feb 2024 to till date.
 
 **Declaration:**
 I hereby declare that the above-mentioned information is true to the best of my knowledge and belief.

@@ -16,7 +16,7 @@
 
 - 📫 How to reach me: Join Keonics Hubli Facebook Page / Watch YouTube Channel: Rashmi KTCHBL / Rashmi Keonics
 
-- 📍 Working Place: Keonics Computer Training Centre, IT Park, Hubli-Hosur
+- 📍 Working Place: KEONICS, IT Park, Hosur-Hubli.
 
 - 🗣️ Languages Known: Kannada, Hindi, English, and Konkani
 - 🎯 Hobbies: Learning Applications

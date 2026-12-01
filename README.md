@@ -19,7 +19,8 @@
 - 📍 Working Place: KEONICS, IT Park, Hosur-Hubli.
 
 - 🗣️ Languages Known: Kannada, Hindi, English, and Konkani
-- 🎯 Hobbies: Learning Applications
+- 🎯**Hobbies:** Learning Applications, Listening to Music
+- 💁‍♀️**Passion:** Motivating and Encouraging People and Students to Participate in Social Activities to Help Society
 - 🌏 Nationality: Indian
 
 - 🎓 EDUCATION QUALIFICATION: M.Com, PGDCA

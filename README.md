@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @Rashmi vernekar
-- 🏫 Faculty at Keonics Computer Training Centre, IT Park, Hubli (From 2008 to Till Date)
 
 - 📚 Handling Subjects: MS-Office, Advanced Excel, Tally ERP-9, Tally Prime, DTP, Spoken English, Internet Operations
 
@@ -28,9 +27,9 @@
 - 👨‍🏫 Teaching Experience: I started my teaching career in 2008 and continue till date.
 
 **Work Experience:**
-*   1 Year Worked as Programming Faculty at Keonics, Karwar in 2016.
+*  15 Years Worked as Senior Faculty at Keonics Computer Training Centre, IT Park, Hubli (From 2008 to 2023)
 *   4 Months Worked as CAB Faculty at Fatima Degree College, Keshwapur, Hubli in 2014.(Part Time)
-*   5 Months Worked as Back Office Executive at Kamal Mehta Group of Companies, Tarihal, Hubli Apr-25 to Aug-2025.
+*   5 Months Worked as Back Office Executive at Kamal Mehta Group of Companies, Tarihal, Hubli Apr-2025 to Aug-2025
 *   Currently Working as Security Supervisor at Keonics IT Park, Hubli under Libra Detective Security Service (LDSS) From Jan 2024 to till date.
 
 **Declaration:**

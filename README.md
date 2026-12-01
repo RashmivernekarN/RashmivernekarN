@@ -9,7 +9,7 @@
 - Also Learnt: FoxPro, VB, VB.Net, ASP.Net
 
 - 👀 I’m interested in: Learning as well as Teaching Python and SAP
-- 🌱 I’m currently learning: SAP
+- 🌱 I’m currently learning: ..........Learning Never End.......... 
 - 💞️ I’m looking to collaborate on: Teaching and Office Work
 
 - 📖 General Knowledge: Cyber Security, Ethical Hacking, Cloud Computing, Blockchain, AWS, Microsoft Azure, VR, IoT, Dark Web, Creating Blogs and Chatbot

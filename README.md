@@ -10,7 +10,7 @@
 
 - 👀 I’m interested in: Learning as well as Teaching Python and SAP
 - 🌱 I’m currently learning: ..........Learning Never End.......... 
-- 💞️ I’m looking to collaborate on: Teaching and Office Work
+- 💞️ I'm looking to collaborate on: Teaching, Office Work and Social Activities
 
 - 📖 General Knowledge: Cyber Security, Ethical Hacking, Cloud Computing, Blockchain, AWS, Microsoft Azure, VR, IoT, Dark Web, Creating Blogs and Chatbot
 
@@ -19,8 +19,8 @@
 - 📍 Working Place: KEONICS, IT Park, Hosur-Hubli.
 
 - 🗣️ Languages Known: Kannada, Hindi, English, and Konkani
-- 🎯**Hobbies:** Learning Applications, Listening to Music
-- 💁‍♀️**Passion:** Motivating and Encouraging People and Students to Participate in Social Activities to Help Society
+- 🎯 Hobbies: Learning Applications, Listening to Music
+- 💁‍♀️ Passion: Motivating and Encouraging People and Students to Participate in Social Activities to Help Society
 - 🌏 Nationality: Indian
 
 - 🎓 EDUCATION QUALIFICATION: M.Com, PGDCA
@@ -29,10 +29,9 @@
 
 **Work Experience:**
 *   1 Year Worked as Programming Faculty at Keonics, Karwar in 2016.
-*   4 Months Worked as CAB Faculty at Fatima Degree College, Keshwapur, Hubli.(Part Time)
-*   Currently Working as Security Supervisor at Keonics IT Park, Hubli under Libra Detective Security Service (LDSS).
+*   4 Months Worked as CAB Faculty at Fatima Degree College, Keshwapur, Hubli in 2014.(Part Time)
+*   5 Months Worked as Back Office Executive at Kamal Mehta Group of Companies, Tarihal, Hubli Apr-25 to Aug-2025.
+*   Currently Working as Security Supervisor at Keonics IT Park, Hubli under Libra Detective Security Service (LDSS) From Jan 2024 to till date.
 
 **Declaration:**
 I hereby declare that the above-mentioned information is true to the best of my knowledge and belief.
-
---->
